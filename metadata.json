@@ -1,0 +1,7 @@
+{
+  "name": "Brasil Urgente AI",
+  "description": "Portal de notícias de última hora com inteligência artificial, notícias em tempo real e sistema de recompensas para leitores.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
